@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Mãos que acolhem</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="corpo-login">
+    <main class="auth-card">
+        <p class="section-tag">Área do usuário</p>
+        <h1 class="login-titulo">Acessar plataforma</h1>
+        <p class="auth-info" id="login-feedback"></p>
+
+        <form action="api/login.php" method="post" class="form-cadastro">
+            <div class="grupo-form">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+            </div>
+            <div class="grupo-form">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="senha" placeholder="Digite sua senha" required>
+            </div>
+            <div class="grupo-form">
+                <button type="submit">Entrar</button>
+            </div>
+        </form>
+
+        <p class="link-login">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+        <p class="link-login"><a href="index.html">Voltar ao início</a></p>
+    </main>
+
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const box = document.getElementById('login-feedback');
+      if (params.get('cadastro') === 'sucesso') {
+        box.textContent = 'Cadastro realizado com sucesso. Agora faça seu login.';
+        box.classList.add('feedback-ok');
+      } else if (params.get('erro') === 'login') {
+        box.textContent = 'E-mail ou senha inválidos.';
+        box.classList.add('feedback-erro');
+      } else if (params.get('erro') === 'campos') {
+        box.textContent = 'Preencha e-mail e senha para continuar.';
+        box.classList.add('feedback-erro');
+      }
+    </script>
+</body>
+</html>

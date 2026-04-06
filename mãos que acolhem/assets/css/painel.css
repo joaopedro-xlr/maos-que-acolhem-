@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+
+.painel-body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f8f6f2;
+    color: #333;
+}
+
+.topo-painel {
+    background: linear-gradient(180deg, #d6af79 0%, #b98a4f 100%);
+    color: #fff;
+    padding: 24px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.topo-painel h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.topo-painel span { color: #fffbe8; }
+
+.btn-sair {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: none;
+    background: #fff;
+    color: #b98a4f;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.painel {
+    width: min(1050px, 92%);
+    margin: 42px auto;
+}
+
+.painel-info {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.menu-painel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 14px 32px rgba(31, 45, 61, .08);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(31, 45, 61, .12);
+}
+
+.card h3 {
+    color: #b98a4f;
+    margin-top: 0;
+}
+
+.rodape {
+    text-align: center;
+    padding: 28px 16px 40px;
+    color: #7c7c7c;
+}
+
+@media (max-width: 720px) {
+    .btn-sair {
+        position: static;
+        margin-top: 16px;
+    }
+}

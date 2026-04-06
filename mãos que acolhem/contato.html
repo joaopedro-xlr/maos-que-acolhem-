@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <title>Contato | Mãos que acolhem</title>
+</head>
+<body>
+    <header>
+        <div class="logo">Mãos que acolhem</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="indexBlog.html">Blog</a></li>
+                <li><a href="comunicacao.html">Comunicação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contato-container">
+        <section class="contato-formulario">
+            <h1>Entre em contato</h1>
+            <p>Envie sua mensagem, dúvida ou sugestão. Ficaremos felizes em receber seu contato.</p>
+
+            <form class="formulario-contato" id="form-contato">
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </section>
+
+        <section class="doacao">
+            <h2>Doações para instituições parceiras</h2>
+            <p>Ajude a fortalecer ações de cuidado e acolhimento para pessoas idosas.</p>
+            <div class="doacao-info">
+                <p><strong>Banco:</strong> Banco Solidário</p>
+                <p><strong>Agência:</strong> 0001</p>
+                <p><strong>Conta:</strong> 12345-6</p>
+                <p><strong>Pix:</strong> doacao@maosqueacolhem.org</p>
+                <button class="botao-doar" type="button">Quero contribuir</button>
+            </div>
+        </section>
+
+        <section class="lares-parceiros">
+            <h2>Lares de idosos parceiros</h2>
+            <ul>
+                <li><strong>Casa São José</strong><br>(86) 3232-1113<br>R. Orlando Carvalho, 4470 - Santa Isabel, Teresina - PI</li>
+                <li><strong>Hope House Senior Teresina</strong><br>(86) 3305-0453<br>R. Tab. José Basílio, 1241 - Fátima, Teresina - PI</li>
+                <li><strong>Vila do Ancião</strong><br>(86) 98876-3544<br>R. Joaquim Carlos Aragão, 3478 - Zoobotânico, Teresina - PI</li>
+                <li><strong>Pastoral do Idoso - Nossa Casa</strong><br>(86) 3232-1132<br>Praça Dom Avelar Brandão Viléla - Fátima, Teresina - PI</li>
+                <li><strong>Lar de Misericórdia</strong><br>(86) 3232-4868<br>Av. Dom Severino, 2451 - Horto, Teresina - PI</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Mãos que acolhem — cuidando com amor e respeito.</p>
+    </footer>
+    <script>
+      const formContato = document.getElementById('form-contato');
+      if (formContato) {
+        formContato.addEventListener('submit', function (event) {
+          event.preventDefault();
+          alert('Mensagem registrada localmente para fins de demonstração.');
+          formContato.reset();
+        });
+      }
+    </script>
+</body>
+</html>

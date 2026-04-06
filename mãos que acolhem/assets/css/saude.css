@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap");
+
+:root {
+    --cor-primaria: #2c3e50;
+    --cor-secundaria: #d4a373;
+    --cor-texto: #1f2d3d;
+    --cor-de-fundo: #faf8f4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--cor-de-fundo);
+    color: var(--cor-texto);
+    line-height: 1.7;
+}
+
+.topo-saude {
+    background: linear-gradient(180deg, #d9b07a 0%, #b78b52 100%);
+    color: #fff;
+    text-align: center;
+    padding: 56px 20px 44px;
+}
+
+.voltar-home {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.topo-saude h1 {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+main {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 56px 0;
+}
+
+.bloco {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 40px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 14px 40px rgba(31, 45, 61, .08);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .7s ease;
+}
+
+.bloco:nth-child(even) {
+    grid-template-columns: .9fr 1.1fr;
+}
+
+.bloco.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.bloco img {
+    width: 100%;
+    border-radius: 16px;
+    object-fit: cover;
+    min-height: 260px;
+}
+
+.texto h2 {
+    color: var(--cor-secundaria);
+    margin: 0 0 10px;
+    font-size: 1.8rem;
+}
+
+.rodape-saude {
+    text-align: center;
+    padding: 24px 16px 36px;
+    color: #6a6a6a;
+}
+
+@media (max-width: 860px) {
+    .bloco,
+    .bloco:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+}

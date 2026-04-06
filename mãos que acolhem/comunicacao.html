@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunicação | Mãos que acolhem</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/comunicacao.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Mãos que acolhem</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="indexBlog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="comunicacao-page">
+        <section class="comunicacao-hero">
+            <div>
+                <p class="section-tag">Espaço de comunicação</p>
+                <h1>Converse por temas e compartilhe momentos com carinho.</h1>
+                <p>Escolha uma sala, informe seu nome e envie mensagens em um ambiente simples e acolhedor.</p>
+            </div>
+            <a class="btn" href="painel.php">Voltar ao painel</a>
+        </section>
+
+        <section class="comunicacao-layout">
+            <aside class="salas-box">
+                <h2>Temas</h2>
+                <div class="salas-grid">
+                    <button class="sala active" data-tema="lembrancas" type="button">Lembranças</button>
+                    <button class="sala" data-tema="saude" type="button">Saúde</button>
+                    <button class="sala" data-tema="atividades" type="button">Atividades</button>
+                    <button class="sala" data-tema="musicas" type="button">Músicas</button>
+                </div>
+                <p class="muted-small">As mensagens são atualizadas automaticamente.</p>
+            </aside>
+
+            <section class="chat-box">
+                <div class="chat-box__header">
+                    <div>
+                        <h2 id="tema-titulo">Lembranças</h2>
+                        <p>Envie uma mensagem para esta sala.</p>
+                    </div>
+                </div>
+
+                <div id="mensagens" class="mensagens"></div>
+
+                <form id="chat-form" class="chat-form">
+                    <div class="chat-form__grid">
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" maxlength="60" required>
+                        <input type="text" id="mensagem" name="mensagem" placeholder="Digite sua mensagem" maxlength="280" required>
+                    </div>
+                    <button type="submit" class="btn">Enviar</button>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Mãos que acolhem — comunicação com respeito e acolhimento.</p>
+    </footer>
+
+    <script src="assets/js/chat.js"></script>
+</body>
+</html>
